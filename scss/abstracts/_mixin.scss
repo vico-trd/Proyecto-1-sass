@@ -1,7 +1,4 @@
 /// Flexbox rápido
-/// @param {String} $direction [row]
-/// @param {String} $justify [center]
-/// @param {String} $align [center]
 @mixin flexposition($direction: row, $justifycontent: center, $alignitem: center) {
   display: flex;
   flex-direction: $direction;
@@ -9,7 +6,7 @@
   align-items: $alignitem;
 }
 
-/// Grid de 9 columnas con márgenes.
+/// Grid de 9 columnas con márgenes
 @mixin layout_basico() {
   display: grid;
   grid-template-columns:
@@ -20,14 +17,7 @@
   grid-gap: 2rem;
 }
 
-/// Grid flexible con auto-fit/auto-fill.
-/// @param {String} $mode [auto-fit]
-/// @param {Length} $min-size [18rem]
-/// @param {Length} $max-size [1fr]
-/// @param {Length} $col-gap [1.5rem]
-/// @param {Length} $row-gap [null]
-/// @param {String} $align [stretch]
-/// @param {String} $justify [stretch]
+/// Grid flexible.
 @mixin grid-flexible(
   $mode     : auto-fit,
   $min-size : 18rem,
@@ -54,7 +44,7 @@
   }
 }
  
-/// Estilos de navegación (lista, ítem, enlace).
+/// Estilos de navegación (lista, ítem, enlace)
 @mixin navigation() {
   &-list {
     @include flexposition(row, space-around, center);
