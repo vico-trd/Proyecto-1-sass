@@ -1,0 +1,61 @@
+@use '../abstracts' as core;
+
+.product-card {
+  background: core.$color-white;
+  border-radius: core.$radius-md;
+  padding: 1.5rem;
+  box-shadow: core.$shadow-card;
+  @include core.flexposition(column, flex-start, stretch);
+  gap: 1rem;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: core.$shadow-hover;
+  }
+
+  &--destacado::after {
+    content: 'Destacado';
+    position: absolute;
+    top: 1.2rem;
+    right: -2.2rem;
+    background: core.$color-primary;
+    color: core.$color-white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.25rem 3rem;
+    transform: rotate(45deg);
+    letter-spacing: 0.05em;
+  }
+
+  &__media {
+    @include core.flexposition(row, center, center);
+
+    img {
+      width: 5rem;
+      height: 5rem;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  }
+
+  &__content {
+    @include core.flexposition(column, flex-start, flex-start);
+    gap: 0.4rem;
+  }
+
+  &__title {
+    font-size: core.$font-size-lg;
+    font-weight: 700;
+    color: core.$color-text;
+  }
+
+  &__text {
+    font-size: core.$font-size-sm;
+    color: core.$color-muted;
+    line-height: 1.65;
+  }
+}
+

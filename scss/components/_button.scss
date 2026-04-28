@@ -1,0 +1,32 @@
+@use '../abstracts' as core;
+
+.btn-gallery {
+  grid-column: 2 / 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .btn-gallery {
+    grid-column: 1 / -1;
+    padding: 0 1.5rem;
+  }
+}
+
+.btn {
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: core.$radius-sm;
+  font-family: core.$font-family;
+  font-size: core.$font-size-md;
+  font-weight: 600;
+  cursor: pointer;
+
+  &--primary   { background: #7c3aed; color: #fff; }
+  &--secondary { background: #a78bfa; color: #fff; }
+  &--accent    { background: #db2777; color: #fff; }
+  &--light     { background: core.$color-white; color: core.$color-text; border: 1px solid core.$color-border; }
+  &--muted     { background: #e5e7eb; color: core.$color-muted; }
+  &--dark      { background: core.$color-footer-bg; color: core.$color-white; }
+}

@@ -1,0 +1,27 @@
+@use '../abstracts' as core;
+
+.heading {
+  text-align: center;
+
+  &__title {
+    font-size: core.$font-size-h1;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin: 0;
+
+    @include core.response(md) {
+      font-size: 2.2rem;
+    }
+
+    @include core.response(sm) {
+      font-size: 1.8rem;
+    }
+  }
+
+  &__subtitle {
+    font-size: core.$font-size-lg;
+    font-weight: 400;
+    color: core.$color-muted;
+    margin: 0.3rem 0 0;
+  }
+}

@@ -1,0 +1,17 @@
+@use '../abstracts' as core;
+
+body {
+  font-family: core.$font-family;
+  background-color: core.$color-bg;
+  color: core.$color-text;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 2rem repeat(7, 1fr) 2rem;
+  grid-auto-rows: min-content;
+  gap: 2rem;
+}
+
+// sus hijos participan directamente en el grid del body
+main {
+  display: contents;
+}

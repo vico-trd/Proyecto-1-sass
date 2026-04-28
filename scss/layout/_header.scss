@@ -1,0 +1,19 @@
+@use '../abstracts' as core;
+
+.header {
+  grid-column: 1 / -1; 
+  background-color: core.$color-header-bg;
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  gap: 1.5rem;
+
+  &__top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
